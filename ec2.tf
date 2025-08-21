@@ -1,5 +1,5 @@
 module "ec2" {
-  source = "../terraform-ec2-module"
+  source = "../terraform-aws-ec2-module"
   sg_ids = var.security_group_ids
   instance_type = var.instance_type
   tags = var.tags
